@@ -1,4 +1,4 @@
-# Authorization Service - Clothing Store
+# Authorization Service - BuyerApp
 
 This repository contains the protocol buffer definition for the Authorization service used in the BuyerApp application.
 
